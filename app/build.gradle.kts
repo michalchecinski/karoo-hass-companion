@@ -58,7 +58,7 @@ android {
         versionCode = buildNumber ?: 1
         versionName = releaseVersion ?: "0.1.0-dev"
         ndk {
-            abiFilters += "arm64-v8a"
+            abiFilters += listOf("armeabi-v7a", "arm64-v8a")
         }
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
