@@ -2,13 +2,13 @@
 
 ## Behavior
 
-Karoo HASS registers a Karoo extension service that observes the SDK's ride
+Karoo Home Assistant registers a Karoo extension service that observes the SDK's ride
 state even while the app UI is closed. After an observed recording or paused
 ride changes to `RideState.Idle`, it posts a Karoo `SystemNotification`:
 
-- Header: **Karoo HASS**
+- Header: **Karoo Home Assistant**
 - Message: **Ride finished. Open your Home Assistant controls.**
-- Action: **Open Karoo HASS**
+- Action: **Open Karoo Home Assistant**
 
 The action opens Quick Access using the normal onboarding, connectivity, and
 PIN checks. Posting or opening the notification does not execute any Home
@@ -42,13 +42,13 @@ pause arms detection again.
 
 ## Device test
 
-1. Install the APK and confirm Karoo HASS is enabled in Karoo's extensions.
+1. Install the APK and confirm Karoo Home Assistant is enabled in Karoo's extensions.
 2. With no ride running, open and close the app: no ride-end notification.
-3. Start a ride and leave Karoo HASS closed.
+3. Start a ride and leave Karoo Home Assistant closed.
 4. Manually pause, resume, and test auto-pause: no ride-end notification.
 5. Finish the ride: check for an immediate banner, then check the notification
    in Control Center. Note when it appears relative to the save/summary flow.
-6. Tap **Open Karoo HASS**: Quick Access opens. Repeat with whole-app PIN
+6. Tap **Open Karoo Home Assistant**: Quick Access opens. Repeat with whole-app PIN
    enabled and confirm the PIN is required before controls become available.
 7. Finish another ride: verify the notification updates and still opens the app.
 8. Turn **Ride-end notification** off in Settings, close the app, and finish

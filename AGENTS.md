@@ -1,5 +1,5 @@
 # Karoo Home Assistant companion
-Karoo Home Assistant companion (`karoo hass companion` or `karoo hass` in short) is an app that allows to make simple actions on your Home Assistant installation using Hammerhead Karoo bike computer. It's like CarPlay companion equivalent for bike computer.
+Karoo Home Assistant companion is an app that allows to make simple actions on your Home Assistant installation using Hammerhead Karoo bike computer. It's like CarPlay companion equivalent for bike computer.
 
 ## Project overview
 The project is built using:
