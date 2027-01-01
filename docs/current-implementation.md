@@ -93,7 +93,7 @@ useful record of the intended scope but does not capture all later UX changes.
 
 - A Karoo extension service observes ride state while the app UI is closed.
 - After a recording or paused ride ends, a Control Center notification offers
-  **Open Karoo HASS**, opening Quick Access with the normal PIN protection.
+  **Open Karoo Home Assistant**, opening Quick Access with the normal PIN protection.
 - Manual pauses, auto-pauses, and initial idle do not trigger a notification.
 - **Settings → Ride-end notification** enables or disables future reminders.
   It defaults to on and persists across restarts.
